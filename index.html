@@ -1,0 +1,45 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button type="button" onclick="ascending()">ascending order</button>
+    <button type="button" onclick="descending()">descending order</button> 
+    
+    <button type="button" onclick="evalute()">evalute values</button>
+    <p id="demo"></p>
+    <p id="demo2"></p>
+    <p id="result"></p>
+    <script>
+        var points = [40, 100, 1000, 5, 25, 10];
+        function ascending() {
+            points.sort(function(a, b){return a - b});
+            document.getElementById("demo").innerHTML = points;
+        }
+        function descending() {
+            points.sort(function(a, b){return b - a});
+            document.getElementById("demo2").innerHTML = points;
+        }
+        var numbers=[45, 4, 9, 16,17, 25];
+        function myfunction(num){
+           result= num*num;
+        }
+        newarray=numbers.map(myfunction);
+        function evalute(){
+            document.getElementById("demo2").innerHTML = "the squared values: " + newarray ;}
+            function evalute(){
+                var x=19
+                var y=10
+                var z=x+y;
+                var z = eval("x + y");
+                var y=eval(" x+y * 10");
+                var x=eval("x * 10");
+
+                 document.getElementById("result").innerHTML = "the result of eval a is " + z + " the result of eval b is " + x + " the result of eval c is " + y; }
+
+    </script>
+    
+</body>
+</html>
